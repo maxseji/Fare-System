@@ -14,6 +14,7 @@ class Vehicle(ABC):
     def set_plate_number(self, plate_number):
         self.__plate_number = plate_number
 
+
  # TODO (Part 2): write get_capacity() and set_capacity(capacity).
  # set_capacity only accepts a whole number greater than 0.
  # Otherwise, print "Invalid capacity." and keep the old value.
@@ -36,5 +37,26 @@ class Vehicle(ABC):
         pass
     
 # ===== Jeepney class (Developer A) =====
+class Jeepney(Vehicle):
+    def __init__(self, plate_number, capacity, route):
+        super().__init__(plate_number, capacity)
+        self.__route = route
+
+    def get_route(self):
+        return self.__route
+
+    def set_route(self, route):
+        self.__route = route
+
+    def compute_fare(self, distance_km):
+        fare = 13.00
+        if distance_km > 4:
+            fare = fare + 1.80 * (distance_km - 4)
+        return round(fare, 2)
+
+    def describe(self):
+        return f"Jeepney {self.get_plate_number()} | Route: {self.__route} | Seats: {self.get_capacity()}"
+    
 # ===== Tricycle class (Developer B) =====
+
 # ===== Test code (Part 6 only) =====
