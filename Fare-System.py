@@ -14,11 +14,6 @@ class Vehicle(ABC):
     def set_plate_number(self, plate_number):
         self.__plate_number = plate_number
 
-    def set_plate_number(self, plate_number):
-            self.__plate_number = plate_number
-
-    
-    
 
  # TODO (Part 2): write get_capacity() and set_capacity(capacity).
  # set_capacity only accepts a whole number greater than 0.
