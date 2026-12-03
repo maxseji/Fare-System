@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: (write your full names here)
+# Authors: Sonny Yuan Bergonio
 # Section: 9-Cesium
 from abc import ABC, abstractmethod
 class Vehicle(ABC):
